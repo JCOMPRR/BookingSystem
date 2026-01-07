@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BookingSystem/BookingSystem.Client/BookingSystem.Client.csproj" />
+  <Project Path="BookingSystem/BookingSystem/BookingSystem.csproj" />
+</Solution>
